@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "updated": "2026-11-29",
+  "pages": [
+    {
+      "name": "EPA Renewable Fuel Standard",
+      "url": "https://www.epa.gov/renewable-fuel-standard-program",
+      "jurisdiction": "Federal",
+      "blurb": "Program home: volumes, rules, compliance notices.",
+      "isDefault": true
+    },
+    {
+      "name": "EPA RFS public data",
+      "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+      "jurisdiction": "Federal",
+      "blurb": "Where EPA posts RIN data releases.",
+      "isDefault": false
+    },
+    {
+      "name": "IRS Clean Fuel Production Credit (45Z)",
+      "url": "https://www.irs.gov/credits-deductions/clean-fuel-production-credit",
+      "jurisdiction": "Federal",
+      "blurb": "Guidance and forms for the 45Z credit.",
+      "isDefault": false
+    },
+    {
+      "name": "DOE Bioenergy Technologies Office",
+      "url": "https://www.energy.gov/eere/bioenergy/bioenergy-technologies-office",
+      "jurisdiction": "Federal",
+      "blurb": "Federal biofuel research and funding news.",
+      "isDefault": false
+    },
+    {
+      "name": "DOE State Laws and Incentives",
+      "url": "https://afdc.energy.gov/laws/state",
+      "jurisdiction": "Federal",
+      "blurb": "Alternative Fuels Data Center, state law tracker.",
+      "isDefault": false
+    },
+    {
+      "name": "CARB Low Carbon Fuel Standard",
+      "url": "https://ww2.arb.ca.gov/our-work/programs/low-carbon-fuel-standard",
+      "jurisdiction": "CA",
+      "blurb": "California's LCFS program page.",
+      "isDefault": true
+    },
+    {
+      "name": "California Energy Commission Clean Transportation Program",
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/clean-transportation-program",
+      "jurisdiction": "CA",
+      "blurb": "Funding for alternative and renewable fuels.",
+      "isDefault": false
+    },
+    {
+      "name": "Oregon Clean Fuels Program",
+      "url": "https://www.oregon.gov/deq/ghgp/cfp/pages/default.aspx",
+      "jurisdiction": "OR",
+      "blurb": "Oregon's clean fuels program page.",
+      "isDefault": true
+    },
+    {
+      "name": "Washington Clean Fuel Standard",
+      "url": "https://ecology.wa.gov/air-climate/reducing-greenhouse-gas-emissions/clean-fuel-standard",
+      "jurisdiction": "WA",
+      "blurb": "Washington's clean fuel standard page.",
+      "isDefault": true
+    },
+    {
+      "name": "New Mexico Clean Transportation Fuel Standard",
+      "url": "https://www.env.nm.gov/clean-transportation-fuel-standard/",
+      "jurisdiction": "NM",
+      "blurb": "New Mexico's new fuel standard and its advisory committee.",
+      "isDefault": false
+    },
+    {
+      "name": "Nebraska Ethanol Board",
+      "url": "https://ethanol.nebraska.gov/",
+      "jurisdiction": "NE",
+      "blurb": "State ethanol board news and policy.",
+      "isDefault": false
+    }
+  ],
+  "moved": {}
+}
